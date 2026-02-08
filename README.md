@@ -39,7 +39,7 @@ int main() {
             .dev_ops = {"AWS", "Docker 🐳", "Jenkins", "Kubernetes"},
             .databases = {"MongoDB", "MySQL", "Redis", "Elasticsearch"}
         },
-        .architecture = {"Static Web Apps", "SPA (Одностраничные приложения)"},
+        .architecture = {"Статические веб-приложения", "SPA (Одностраничные приложения)"},
         .current_focus = "Учусь до посинения 📚",
         .business_area = "Отсутствует"
     };
